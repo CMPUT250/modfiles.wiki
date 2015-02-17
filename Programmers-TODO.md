@@ -1,4 +1,7 @@
 **1.** Start scriptease storyline for the game
+- create doors that connect office/outside
+- create the characters and their conversations 
+- have journal entries 
 
 **2.** Implement recorder scenes with audio
 
