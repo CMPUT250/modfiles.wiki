@@ -1,4 +1,4 @@
-1. Start scriptease storyline for the game
+**1.** Start scriptease storyline for the game
 
 2. Implement recorder scenes with audio
 
