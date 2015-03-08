@@ -1,0 +1,5 @@
+- go into hallway 1 and into the secret door to the boiler room
+- add interior poisoned under area properties
+- add ghosts with harder patterns to avoid
+- have the bar decrease when inside control room
+- have hp decrease gradually until you reach the boiler room to simulate the poisonous environment
