@@ -3,3 +3,4 @@ Things to do/try:
 - remove the combat portion of the game, focus on traps and stealth
 - fix bugs (PLAY TEST ALOT)
 - have ghost run at you if you get into a certain radius
+- have a teleportation game room design mod with a candle to indicate which door to go
