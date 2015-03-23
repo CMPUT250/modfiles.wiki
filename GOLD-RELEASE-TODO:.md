@@ -10,3 +10,4 @@ Things to do/try:
      - one will be the hallway with ghost avoidance/traps 
      - one will be the teleportation room with minimal avoidance or none
      - last will be the ghost avoidance/traps while having a time limit (poison)
+- trap will be poison gas that sprays on intervals 
