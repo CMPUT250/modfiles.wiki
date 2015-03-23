@@ -5,3 +5,8 @@ Things to do/try:
 - have ghost run at you if you get into a certain radius
 - have a teleportation game room design mod with a candle to indicate which door to go
 - change the interrogation scene to have a movie (image) pop up
+- scrap the control room
+- have 3 doors, each connects do a different level/puzzle
+     - one will be the hallway with ghost avoidance 
+     - one will be the teleportation room with minimal avoidance or none
+     - last will be a mixture of both gameplay
