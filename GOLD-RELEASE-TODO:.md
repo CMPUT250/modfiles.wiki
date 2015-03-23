@@ -4,3 +4,4 @@ Things to do/try:
 - fix bugs (PLAY TEST ALOT)
 - have ghost run at you if you get into a certain radius
 - have a teleportation game room design mod with a candle to indicate which door to go
+- change the interrogation scene to have a movie (image) pop up
