@@ -7,6 +7,6 @@ Things to do/try:
 - change the interrogation scene to have a movie (image) pop up
 - scrap the control room
 - have 3 doors, each connects do a different level/puzzle
-     - one will be the hallway with ghost avoidance 
+     - one will be the hallway with ghost avoidance/traps 
      - one will be the teleportation room with minimal avoidance or none
-     - last will be a mixture of both gameplay
+     - last will be the ghost avoidance/traps while having a time limit (poison)
